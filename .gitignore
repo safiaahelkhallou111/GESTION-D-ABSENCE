@@ -1,0 +1,36 @@
+# Configuration sensible
+config/db.php
+backend/config/db.php
+
+# Dossiers d'uploads
+uploads/
+/uploads/
+
+# Fichiers d'environnement
+.env
+.env.local
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dépendances
+vendor/
+node_modules/
+composer.lock
+
+# Cache et fichiers temporaires
+*.log
+.cache/
+tmp/
+temp/
+
+# Fichiers système
+Thumbs.db
+.DS_Store
